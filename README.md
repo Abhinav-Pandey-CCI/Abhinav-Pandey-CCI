@@ -32,7 +32,16 @@
 
 ###
 
-<p align="left">I’m a 17-year-old student technologist from India . deeply interested in building things at the intersection of programming, robotics, and AI. I like breaking systems apart to understand how they work internally, not just using them.<br>🔭 I’m working on developing my brand, validating startup ideas, and Working on my next Tech Startup<br><br>   📚 I’m currently getting deeper into AI/ML, with a focus on practical applications and real-world problem solving<br>   ⚡ In my free time I experiment with ideas, refine unfinished projects, and study how real-world tech products scale</p>
+<p align="left">I’m Abhinav Pandey, also known as Decoding Blaze — a 17-year-old technologist, builder, and startup founder from India, working at the intersection of AI, robotics, programming, and futuristic technology.
+
+I enjoy breaking systems apart to understand how they work internally rather than just using them superficially. My interests include artificial intelligence, embedded systems, automation, robotics, Arduino-based development, and real-world problem solving through technology.
+
+Currently, I’m building my personal brand through Decoding Blaze while developing SalvaZer, a futuristic AI & robotics startup focused on innovation-driven technology and intelligent systems.
+
+I’m actively exploring AI/ML with a focus on practical implementation, experimentation, and scalable product development. Most of my time goes into building projects, refining ideas, studying technology ecosystems, and understanding how impactful tech products evolve from concepts into real-world systems.
+
+Long-term mission: A mission to make India a global technology hub through innovation, deep-tech development, and futuristic product creation.
+</p>
 
 ###
 
